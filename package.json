@@ -1,0 +1,13 @@
+{
+  "name": "Codependence starter",
+  "private": true,
+  "scripts": {
+    "start": "codependence --update",
+    "test": "mocha index.js"
+  },
+  "devDependencies": {
+    "codependence": "^0.3.1",
+    "mocha": "^11.7.0",
+    "ramda": "^0.30.1"
+  }
+}
